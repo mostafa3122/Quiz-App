@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/features/auth/components/LoginForm"  ],
   "exclude": ["node_modules"]
 }
